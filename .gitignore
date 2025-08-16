@@ -1,0 +1,21 @@
+# Maven
+target/
+*.log
+*.class
+
+# IDEs
+.classpath
+.project
+.settings/
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test-output/
+
+# Sensitive test data
+src/test/resources/data.properties
